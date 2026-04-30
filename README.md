@@ -1,6 +1,6 @@
 # clickifyr
 
-A new Flutter project.
+Clickifyr is a cross-platform mobile application built with Flutter that simplifies program management and student enrollment for educational institutes. Admins can manage courses, internships, and announcements in real-time, while students can browse and enroll seamlessly.
 
 ## Getting Started
 
